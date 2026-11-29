@@ -1168,7 +1168,7 @@ export function MacroGrid({
   return (
     <div
       ref={containerRef}
-      className="relative w-full h-full overflow-hidden select-none bg-[#ECEEF0]"
+      className="relative w-full h-full overflow-hidden select-none bg-[#BAB7B3]"
     >
       <div className="absolute top-3 right-6 z-20 text-black pointer-events-none">
         <BrandSlashCluster />
@@ -1184,7 +1184,7 @@ export function MacroGrid({
       {/* 3. MAIN EXHIBITION MEDIA WALL: ALL 76 CASES VISIBLE ACROSS 3 SEAMLESS PORTIONS AS ONE UNIFIED BLOCK */}
       <div className="relative w-full h-full max-h-screen overflow-hidden flex items-center justify-center p-4">
         {displayItems.length === 0 ? (
-          <div className="pointer-events-auto flex flex-col items-center justify-center p-8 text-center border border-dashed border-black/30 bg-[#ECEEF0] w-full max-w-md my-auto shadow-md">
+          <div className="pointer-events-auto flex flex-col items-center justify-center p-8 text-center border border-dashed border-black/30 bg-[#BAB7B3] w-full max-w-md my-auto shadow-md">
             <p className="font-display text-sm uppercase tracking-wider text-black font-bold mb-1.5">
               NESSUN SEGNO CORRISPONDENTE
             </p>
