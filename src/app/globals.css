@@ -36,7 +36,8 @@
 }
 
 :root {
-  --bg-color: #BAB7B3; /* Grigio caldo della parete */
+  --exhibition-color: #BAB7B3;
+  --bg-color: color-mix(in srgb, var(--exhibition-color) 65%, white); /* Colore della mostra al 65% su bianco */
   --text-color: #000000; /* Testi neri */
   --text-muted: rgba(0, 0, 0, 0.55);
   --border-subtle: rgba(0, 0, 0, 0.12);
@@ -81,7 +82,7 @@ html, body {
 
 ::selection {
   background: #000000;
-  color: #BAB7B3;
+  color: var(--bg-color);
 }
 
 /* Typography Utility Classes */
@@ -102,24 +103,24 @@ html, body {
   letter-spacing: 0.03em;
 }
 
-/* Edge Fades in #BAB7B3 */
+/* Edge fades follow the same diluted exhibition background. */
 .edge-fade-top {
-  background: linear-gradient(180deg, #BAB7B3 0%, rgba(186, 183, 179, 0.85) 45%, rgba(186, 183, 179, 0) 100%);
+  background: linear-gradient(180deg, var(--bg-color) 0%, color-mix(in srgb, var(--bg-color) 85%, transparent) 45%, transparent 100%);
   pointer-events: none;
 }
 
 .edge-fade-bottom {
-  background: linear-gradient(0deg, #BAB7B3 0%, rgba(186, 183, 179, 0.85) 45%, rgba(186, 183, 179, 0) 100%);
+  background: linear-gradient(0deg, var(--bg-color) 0%, color-mix(in srgb, var(--bg-color) 85%, transparent) 45%, transparent 100%);
   pointer-events: none;
 }
 
 .edge-fade-left {
-  background: linear-gradient(90deg, #BAB7B3 0%, rgba(186, 183, 179, 0) 100%);
+  background: linear-gradient(90deg, var(--bg-color) 0%, transparent 100%);
   pointer-events: none;
 }
 
 .edge-fade-right {
-  background: linear-gradient(270deg, #BAB7B3 0%, rgba(186, 183, 179, 0) 100%);
+  background: linear-gradient(270deg, var(--bg-color) 0%, transparent 100%);
   pointer-events: none;
 }
 

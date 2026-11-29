@@ -6,7 +6,7 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 1,
   userScalable: false,
-  themeColor: "#BAB7B3",
+  themeColor: "#D2D0CE",
 };
 
 export const metadata: Metadata = {
@@ -37,8 +37,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="it" className="overflow-hidden bg-[#BAB7B3]">
-      <body className="w-screen h-screen overflow-hidden bg-[#BAB7B3] text-[#000000] antialiased select-none font-body">
+    <html lang="it" className="overflow-hidden bg-background">
+      <body className="w-screen h-screen overflow-hidden bg-background text-[#000000] antialiased select-none font-body">
         {children}
       </body>
     </html>

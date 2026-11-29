@@ -259,10 +259,10 @@ export function BeyondView({
   return (
     <div
       ref={containerRef}
-      className="relative w-full h-full overflow-hidden flex flex-col justify-between bg-[#BAB7B3] text-black font-body select-none"
+      className="relative w-full h-full overflow-hidden flex flex-col justify-between bg-background text-black font-body select-none"
     >
       {/* 1. TOP CONTROL BAR */}
-      <div className="w-full z-20 px-4 sm:px-8 pt-3.5 pb-2.5 border-b border-black/15 bg-[#BAB7B3]/95 backdrop-blur-sm">
+      <div className="w-full z-20 px-4 sm:px-8 pt-3.5 pb-2.5 border-b border-black/15 bg-background/95 backdrop-blur-sm">
         <div className="w-full flex flex-col md:flex-row md:items-center justify-start gap-4 sm:gap-8">
           <div className="flex items-center gap-3 flex-shrink-0">
             <button
@@ -292,7 +292,7 @@ export function BeyondView({
                     onClick={() => setActiveCategoryId(cat.id)}
                     className={`font-display text-[10px] tracking-wider uppercase px-2.5 py-1 border transition-all cursor-pointer whitespace-nowrap rounded-none ${
                       isActive
-                        ? "border-black bg-black text-[#BAB7B3] font-bold shadow-sm"
+                        ? "border-black bg-black text-background font-bold shadow-sm"
                         : "border-black/20 text-black/80 hover:border-black hover:text-black bg-transparent"
                     }`}
                   >
@@ -312,7 +312,7 @@ export function BeyondView({
                     onClick={() => setActiveCategoryId(cat.id)}
                     className={`font-display text-[10px] tracking-wider uppercase px-2.5 py-1 border transition-all cursor-pointer whitespace-nowrap rounded-none ${
                       isActive
-                        ? "border-black bg-black text-[#BAB7B3] font-bold shadow-sm"
+                        ? "border-black bg-black text-background font-bold shadow-sm"
                         : "border-black/20 text-black/80 hover:border-black hover:text-black bg-transparent"
                     }`}
                   >
@@ -562,7 +562,7 @@ export function BeyondView({
       </div>
 
       {/* 3. BOTTOM FOOTER HINT */}
-      <div className="w-full z-20 px-6 py-2 border-t border-black/15 bg-[#BAB7B3]/95 flex items-center justify-between font-body text-[10px] text-black/60">
+      <div className="w-full z-20 px-6 py-2 border-t border-black/15 bg-background/95 flex items-center justify-between font-body text-[10px] text-black/60">
         <span>
           SCORRI IN GIÙ PER TORNARE A{" "}
           <button
