@@ -6,7 +6,7 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 1,
   userScalable: false,
-  themeColor: "#D2D0CE",
+  themeColor: "#E0DFDD",
 };
 
 export const metadata: Metadata = {

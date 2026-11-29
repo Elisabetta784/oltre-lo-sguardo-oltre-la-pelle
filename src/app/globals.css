@@ -37,7 +37,7 @@
 
 :root {
   --exhibition-color: #BAB7B3;
-  --bg-color: color-mix(in srgb, var(--exhibition-color) 65%, white); /* Colore della mostra al 65% su bianco */
+  --bg-color: color-mix(in srgb, var(--exhibition-color) 45%, white); /* Colore della mostra al 45% su bianco */
   --text-color: #000000; /* Testi neri */
   --text-muted: rgba(0, 0, 0, 0.55);
   --border-subtle: rgba(0, 0, 0, 0.12);
